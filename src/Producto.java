@@ -32,4 +32,12 @@ public class Producto {
         return stock;
     }
 
+    // NUEVO MÉTODO: Permite reducir el stock tras una venta
+    public void reducirStock(int cantidadVendida) {
+        if (this.stock >= cantidadVendida) {
+            this.stock -= cantidadVendida;
+        } else {
+            System.out.println("Alerta: Stock insuficiente para " + this.nombre);
+        }
+    }
 }
